@@ -36,7 +36,7 @@
 
     body {
       font-family: 'Zen Kaku Gothic New', sans-serif;
-      background-color: #0a0f1a;
+      background-color: #0a1410;
       color: #e2e8f0;
       -webkit-font-smoothing: antialiased;
     }
@@ -79,30 +79,30 @@
       height: 140px;
       border-radius: 50%;
       object-fit: cover;
-      border: 2px solid rgba(200, 169, 96, 0.3);
-      box-shadow: 0 0 40px rgba(200, 169, 96, 0.08);
+      border: 2px solid rgba(120, 180, 140, 0.3);
+      box-shadow: 0 0 40px rgba(120, 180, 140, 0.08);
     }
 
     /* Section divider */
     .divider {
       width: 40px;
       height: 1px;
-      background: linear-gradient(90deg, transparent, #c8a960, transparent);
+      background: linear-gradient(90deg, transparent, #78b48c, transparent);
       margin: 0 auto;
     }
 
     /* Service card */
     .service-card {
-      background: rgba(26, 35, 50, 0.6);
-      border: 1px solid rgba(148, 163, 184, 0.08);
+      background: rgba(16, 36, 26, 0.6);
+      border: 1px solid rgba(120, 180, 140, 0.08);
       border-radius: 12px;
       padding: 28px 24px;
       transition: border-color 0.3s ease, background 0.3s ease;
     }
 
     .service-card:hover {
-      border-color: rgba(200, 169, 96, 0.2);
-      background: rgba(26, 35, 50, 0.8);
+      border-color: rgba(120, 180, 140, 0.25);
+      background: rgba(16, 36, 26, 0.8);
     }
 
     /* Contact link */
@@ -111,8 +111,8 @@
       align-items: center;
       gap: 12px;
       padding: 14px 20px;
-      background: rgba(26, 35, 50, 0.4);
-      border: 1px solid rgba(148, 163, 184, 0.06);
+      background: rgba(16, 36, 26, 0.4);
+      border: 1px solid rgba(120, 180, 140, 0.06);
       border-radius: 10px;
       text-decoration: none;
       color: #cbd5e1;
@@ -121,8 +121,8 @@
     }
 
     .contact-link:hover {
-      background: rgba(36, 48, 68, 0.6);
-      border-color: rgba(200, 169, 96, 0.15);
+      background: rgba(20, 46, 32, 0.6);
+      border-color: rgba(120, 180, 140, 0.2);
       color: #e2e8f0;
     }
 
@@ -134,7 +134,7 @@
     }
 
     /* Accent text */
-    .accent { color: #c8a960; }
+    .accent { color: #78b48c; }
 
     /* Section spacing */
     section {
@@ -152,7 +152,7 @@
       font-size: 0.75rem;
       letter-spacing: 0.2em;
       text-transform: uppercase;
-      color: #c8a960;
+      color: #78b48c;
       margin-bottom: 8px;
     }
   </style>
@@ -161,24 +161,28 @@
   <div class="content-wrapper">
 
     <!-- Hero -->
-    <section class="min-h-screen flex flex-col items-center justify-center text-center">
-      <div class="fade-up">
-        <img src="img/nishiyama-akihiro.jpg" alt="西山 明宏" class="profile-img mx-auto mb-8">
+    <section class="flex flex-col items-center justify-center text-center" style="padding-top: 48px; padding-bottom: 40px;">
+      <div class="fade-up flex items-center gap-5 mb-6">
+        <img src="img/nishiyama-akihiro.jpg" alt="西山 明宏" class="profile-img" style="width: 96px; height: 96px;">
+        <div class="text-left">
+          <h1 class="font-zen font-700 text-xl sm:text-2xl tracking-wide mb-1">
+            西山 明宏
+          </h1>
+          <p class="font-cormorant text-xs sm:text-sm tracking-widest text-slate-400" style="letter-spacing: 0.15em;">
+            Akihiro Nishiyama
+          </p>
+        </div>
       </div>
       <div class="fade-up">
-        <h1 class="font-zen font-700 text-2xl sm:text-3xl tracking-wide mb-3">
-          西山 明宏
-        </h1>
-        <p class="font-cormorant text-sm sm:text-base tracking-widest text-slate-400 mb-6" style="letter-spacing: 0.15em;">
-          Akihiro Nishiyama
+        <p class="text-lg sm:text-xl font-zen font-700 leading-relaxed max-w-sm mx-auto" style="color: #e2e8f0;">
+          プロ品質のSEOを、<br>AIで内製化する。
+        </p>
+        <p class="text-sm mt-3 max-w-xs mx-auto leading-relaxed" style="color: #64748b;">
+          人に頼らず、仕組みで回す。<br>
+          人材不足でも、事業は前に進む。
         </p>
       </div>
-      <div class="fade-up">
-        <p class="text-lg sm:text-xl font-zen font-500 leading-relaxed max-w-md mx-auto" style="color: #cbd5e1;">
-          SEO × AI で、<br class="sm:hidden">事業を前に進める。
-        </p>
-      </div>
-      <div class="fade-up mt-12">
+      <div class="fade-up mt-8">
         <div class="divider"></div>
       </div>
     </section>
@@ -195,8 +199,9 @@
           検索エンジン最適化だけでなく、コンテンツ戦略の設計から実装まで一貫して対応してきました。
         </p>
         <p>
-          現在は<span class="accent font-500">AI業務改善</span>の支援にも注力。
-          Claude Code・MCP・GASなどを活用し、業務フローの自動化を実装レベルで構築できます。
+          現在は<span class="accent font-500">SEO内製化 × AI</span>の仕組み構築に注力。
+          プロのSEOノウハウと御社の強みを掛け合わせた記事コンテンツを社内で量産できる体制を、AIで実現します。
+          分析・課題発見・改善実行まで半自動化し、業務工数を大幅に削減。
         </p>
         <p>
           SEO・AI・マーケティング・実装——<br>
@@ -213,33 +218,39 @@
         <h2 class="font-zen font-700 text-xl sm:text-2xl mb-10">サービス</h2>
       </div>
       <div class="grid gap-4">
+        <div class="service-card fade-up" style="border-color: rgba(120, 180, 140, 0.25); background: rgba(16, 36, 26, 0.8);">
+          <div class="flex items-start gap-4">
+            <span class="text-2xl mt-0.5" style="color: #78b48c;">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714a2.25 2.25 0 00.659 1.591L19 14.5M14.25 3.104c.251.023.501.05.75.082M19 14.5l-2.47 5.527a.75.75 0 01-.685.473H8.155a.75.75 0 01-.685-.473L5 14.5m14 0H5"/></svg>
+            </span>
+            <div>
+              <p class="text-xs font-500 mb-2 inline-block px-2 py-0.5 rounded" style="background: rgba(120, 180, 140, 0.12); color: #78b48c;">主力サービス</p>
+              <h3 class="font-zen font-700 text-base mb-2">SEO内製化 × AI</h3>
+              <p class="text-sm mb-3" style="color: #94a3b8;">SEOを外注で終わらせない。プロの知見と御社の強みを掛け合わせた記事コンテンツを、社内で量産できる仕組みをAIで構築します。</p>
+              <ul class="text-xs space-y-1.5" style="color: #64748b;">
+                <li>- 自社の強みを反映した記事を社内で量産</li>
+                <li>- SEO分析・課題発見・改善実行を半自動化</li>
+                <li>- 業務工数を大幅削減しながら品質を維持</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
         <div class="service-card fade-up">
           <div class="flex items-start gap-4">
-            <span class="text-2xl mt-0.5" style="color: #c8a960;">
+            <span class="text-2xl mt-0.5" style="color: #78b48c;">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
             </span>
             <div>
               <h3 class="font-zen font-700 text-base mb-2">SEOコンサルティング</h3>
-              <p class="text-sm" style="color: #64748b;">テクニカルSEO診断・KW戦略設計・コンテンツ最適化。データに基づく施策で検索流入を最大化します。</p>
+              <p class="text-sm" style="color: #64748b;">テクニカルSEO診断・KW戦略設計・コンテンツ最適化。90社以上の支援実績に基づき、データドリブンで検索流入を最大化します。</p>
             </div>
           </div>
         </div>
 
         <div class="service-card fade-up">
           <div class="flex items-start gap-4">
-            <span class="text-2xl mt-0.5" style="color: #c8a960;">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714a2.25 2.25 0 00.659 1.591L19 14.5M14.25 3.104c.251.023.501.05.75.082M19 14.5l-2.47 5.527a.75.75 0 01-.685.473H8.155a.75.75 0 01-.685-.473L5 14.5m14 0H5"/></svg>
-            </span>
-            <div>
-              <h3 class="font-zen font-700 text-base mb-2">AI業務改善支援</h3>
-              <p class="text-sm" style="color: #64748b;">Claude Code・MCP・GASを活用した業務フロー自動化。構想から実装まで一気通貫で対応します。</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="service-card fade-up">
-          <div class="flex items-start gap-4">
-            <span class="text-2xl mt-0.5" style="color: #c8a960;">
+            <span class="text-2xl mt-0.5" style="color: #78b48c;">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16.862 4.487l1.687-1.688a1.875 1.875 0 112.652 2.652L10.582 16.07a4.5 4.5 0 01-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 011.13-1.897l8.932-8.931zM16.862 4.487L19.5 7.125M18 14v4.75A2.25 2.25 0 0115.75 21H5.25A2.25 2.25 0 013 18.75V8.25A2.25 2.25 0 015.25 6H10"/></svg>
             </span>
             <div>
@@ -251,12 +262,12 @@
 
         <div class="service-card fade-up">
           <div class="flex items-start gap-4">
-            <span class="text-2xl mt-0.5" style="color: #c8a960;">
+            <span class="text-2xl mt-0.5" style="color: #78b48c;">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.375 19.5h17.25m-17.25 0a1.125 1.125 0 01-1.125-1.125M3.375 19.5h1.5C5.496 19.5 6 18.996 6 18.375m-2.625 0V5.625m0 12.75v-1.5c0-.621.504-1.125 1.125-1.125m18.375 2.625V5.625m0 12.75c0 .621-.504 1.125-1.125 1.125m1.125-1.125v-1.5c0-.621-.504-1.125-1.125-1.125m0 3.75h-1.5A1.125 1.125 0 0118 18.375M20.625 4.5H3.375m17.25 0c.621 0 1.125.504 1.125 1.125M20.625 4.5h-1.5C18.504 4.5 18 5.004 18 5.625m3.75 0v1.5c0 .621-.504 1.125-1.125 1.125M3.375 4.5c-.621 0-1.125.504-1.125 1.125M3.375 4.5h1.5C5.496 4.5 6 5.004 6 5.625m-3.75 0v1.5c0 .621.504 1.125 1.125 1.125m0 0h1.5m-1.5 0c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125m1.5-3.75C5.496 8.25 6 7.746 6 7.125v-1.5M4.875 8.25C5.496 8.25 6 8.754 6 9.375v1.5m0-5.25v5.25m0-5.25C6 5.004 6.504 4.5 7.125 4.5h9.75c.621 0 1.125.504 1.125 1.125m1.125 2.625h1.5m-1.5 0A1.125 1.125 0 0118 7.125v-1.5m1.125 2.625c-.621 0-1.125.504-1.125 1.125v1.5m2.625-2.625c.621 0 1.125.504 1.125 1.125v1.5c0 .621-.504 1.125-1.125 1.125M18 5.625v5.25M7.125 12h9.75m-9.75 0A1.125 1.125 0 016 10.875M7.125 12C6.504 12 6 12.504 6 13.125m0-2.25c0 .621.504 1.125 1.125 1.125M18 10.875c0 .621-.504 1.125-1.125 1.125M18 10.875c0 .621.504 1.125 1.125 1.125m-2.25 0c.621 0 1.125.504 1.125 1.125m-12 5.25v-5.25m0 5.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125m-12 0v-1.5c0-.621-.504-1.125-1.125-1.125M18 18.375v-5.25m0 5.25v-1.5c0-.621.504-1.125 1.125-1.125M18 13.125v1.5c0 .621.504 1.125 1.125 1.125M18 13.125c0-.621.504-1.125 1.125-1.125M6 13.125v1.5c0 .621-.504 1.125-1.125 1.125M6 13.125C6 12.504 5.496 12 4.875 12m-1.5 0h1.5m-1.5 0c-.621 0-1.125.504-1.125 1.125v1.5c0 .621.504 1.125 1.125 1.125M19.125 12h1.5m0 0c.621 0 1.125.504 1.125 1.125v1.5c0 .621-.504 1.125-1.125 1.125m-17.25 0h1.5m14.25 0h1.5"/></svg>
             </span>
             <div>
               <h3 class="font-zen font-700 text-base mb-2">演劇プロデュース・WS運営</h3>
-              <p class="text-sm" style="color: #64748b;">万能グローブガラパゴスダイナモス所属。公演プロデュース・ワークショップの企画運営を行っています。</p>
+              <p class="text-sm" style="color: #64748b;">万能グローブガラパゴスダイナモス所属。3都市4,000人超動員の公演制作プロデューサー。</p>
             </div>
           </div>
         </div>
@@ -272,13 +283,14 @@
       <div class="fade-up space-y-6 text-sm sm:text-base leading-relaxed" style="color: #94a3b8;">
         <p>
           福岡を拠点に活動する劇団<span class="accent font-500">「万能グローブガラパゴスダイナモス」</span>に所属。
-          プロデューサーとして公演の企画・制作・集客を担当しています。
+          制作プロデューサーとして公演の企画・制作・集客を担当しています。
+        </p>
+        <p>
+          2025年4月、福岡市民ホール開館記念公演<span class="accent font-500">「見上げんな！」</span>では制作プロデューサーを担当。
+          東京・大阪・福岡の<span class="accent font-500">3都市で4,000人以上</span>を動員し、大好評を博しました。
         </p>
         <p>
           2026年2月には福岡市美術館と共同で<span class="accent font-500">「アート×演劇」ワークショップ</span>を開催。
-          アートと演劇を掛け合わせた体験型プログラムを提供しました。
-        </p>
-        <p>
           <span class="accent font-500">2026年6月</span>に次回公演を予定しています。
         </p>
       </div>
